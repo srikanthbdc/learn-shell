@@ -3,3 +3,5 @@
 bash shell scripting
 
 HI HI
+added few lines
+cd 
